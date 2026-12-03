@@ -1,29 +1,71 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-02T09:05:11+00:00",
+  "updated_at": "2026-12-03T13:31:58+00:00",
   "source": "Obwieszczenia Ministra Energii w sprawie maksymalnej ceny paliw ciekłych na stacji paliw (Monitor Polski, api.sejm.gov.pl) oraz komunikaty Ministerstwa Energii (gov.pl/web/energia)",
   "latest": {
-    "eli": "MP/2026/1194",
-    "position": 1194,
-    "announced": "2026-12-01",
-    "valid_from": "2026-12-02",
-    "source_url": "https://monitorpolski.gov.pl/MP/2026/1194",
+    "eli": "MP/2026/1200",
+    "position": 1200,
+    "announced": "2026-12-03",
+    "valid_from": "2026-12-04",
+    "source_url": "https://monitorpolski.gov.pl/MP/2026/1200",
     "prices": {
       "pb95": {
-        "net": 5.43,
-        "gross": 5.86
+        "net": 5.55,
+        "gross": 5.99
       },
       "pb98": {
-        "net": 6.01,
-        "gross": 6.49
+        "net": 6.14,
+        "gross": 6.63
       },
       "on": {
-        "net": 6.69,
-        "gross": 7.22
+        "net": 6.74,
+        "gross": 7.28
       }
     }
   },
   "history": [
+    {
+      "eli": "MP/2026/1200",
+      "position": 1200,
+      "announced": "2026-12-03",
+      "valid_from": "2026-12-04",
+      "source_url": "https://monitorpolski.gov.pl/MP/2026/1200",
+      "prices": {
+        "pb95": {
+          "net": 5.55,
+          "gross": 5.99
+        },
+        "pb98": {
+          "net": 6.14,
+          "gross": 6.63
+        },
+        "on": {
+          "net": 6.74,
+          "gross": 7.28
+        }
+      }
+    },
+    {
+      "eli": "MP/2026/1199",
+      "position": 1199,
+      "announced": "2026-12-02",
+      "valid_from": "2026-12-03",
+      "source_url": "https://monitorpolski.gov.pl/MP/2026/1199",
+      "prices": {
+        "pb95": {
+          "net": 5.52,
+          "gross": 5.96
+        },
+        "pb98": {
+          "net": 6.1,
+          "gross": 6.59
+        },
+        "on": {
+          "net": 6.75,
+          "gross": 7.29
+        }
+      }
+    },
     {
       "eli": "MP/2026/1194",
       "position": 1194,
