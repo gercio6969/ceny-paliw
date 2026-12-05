@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-04T19:44:19+00:00",
+  "updated_at": "2026-12-05T04:25:27+00:00",
   "items": {
     "brent": {
-      "value": 91.62,
+      "value": 91.63,
       "previous": 92.94,
       "date": "2026-12-04",
       "history": [
@@ -125,14 +125,14 @@
         ],
         [
           "2026-12-04",
-          91.62
+          91.63
         ]
       ],
       "unit": "USD/bbl",
       "label": "Ropa Brent",
       "source": "ICE Brent (kontrakt), Yahoo Finance",
       "stale": false,
-      "value_pln": 377.25
+      "value_pln": 377.29
     },
     "usdpln": {
       "value": 4.1175,
@@ -271,28 +271,32 @@
       "source": "ORLEN, hurtowe ceny paliw",
       "products": {
         "pb95": {
-          "value": 5.234,
-          "per_m3": 5234.0,
-          "date": "2026-12-04"
+          "value": 5.243,
+          "per_m3": 5243.0,
+          "date": "2026-12-05"
         },
         "pb98": {
-          "value": 5.796,
-          "per_m3": 5796.0,
-          "date": "2026-12-04"
+          "value": 5.808,
+          "per_m3": 5808.0,
+          "date": "2026-12-05"
         },
         "on": {
-          "value": 6.385,
-          "per_m3": 6385.0,
-          "date": "2026-12-04"
+          "value": 6.395,
+          "per_m3": 6395.0,
+          "date": "2026-12-05"
         }
       },
       "stale": false
     },
     "orlen_shares": {
-      "value": 125.12,
-      "previous": 125.14,
-      "date": "2026-12-04",
+      "value": 125.14,
+      "previous": 126.44,
+      "date": "2026-12-03",
       "history": [
+        [
+          "2026-10-22",
+          152.48
+        ],
         [
           "2026-10-23",
           156.34
@@ -408,10 +412,6 @@
         [
           "2026-12-03",
           125.14
-        ],
-        [
-          "2026-12-04",
-          125.12
         ]
       ],
       "unit": "zł",
