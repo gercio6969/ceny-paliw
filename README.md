@@ -35,8 +35,8 @@ Każde źródło pobierane jest osobno. Gdy któreś nie odpowiada, zostaje osta
 
 ## Harmonogram
 
-Aktualizacja działa w całości na GitHubie, co 6 godzin (w Polsce zimą ok. 6:17, 12:17, 18:17 i 0:17).
-Uruchomienie około 18:00 łapie obwieszczenie z cenami na jutro. Ręczne sprawdzenie w dowolnej chwili:
+Aktualizacja działa w całości na GitHubie: ceny paliw co godzinę, dane rynkowe 4 razy dziennie.
+GitHub część zaplanowanych przebiegów pomija, dlatego sprawdzamy często. Ręczne sprawdzenie w dowolnej chwili:
 
 ```bash
 gh workflow run update-and-deploy.yml --repo gercio6969/ceny-paliw

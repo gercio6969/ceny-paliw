@@ -1,12 +1,16 @@
 name: Aktualizacja cen i publikacja
 
 on:
-  # Co 6 godzin. Cron działa w UTC: 05:17, 11:17, 17:17, 23:17 UTC,
-  # czyli w Polsce zimą 6:17, 12:17, 18:17, 0:17 (latem godzinę później).
-  # Uruchomienie ok. 18:00 łapie obwieszczenie z cenami na jutro, publikowane zwykle po południu.
-  # GitHub potrafi opóźnić harmonogram nawet o kilkadziesiąt minut.
+  # GitHub uruchamia harmonogramy zawodnie: z 4 zaplanowanych przebiegów dziennie w grudniu 2026
+  # odbywały się 1–3, o przypadkowych porach. Dlatego sprawdzamy ceny co godzinę – nawet jeśli
+  # większość przebiegów przepadnie, któryś trafi po publikacji obwieszczenia (zwykle 12–16).
+  # Przebieg ~30 s, repozytorium publiczne – minuty Actions są bezpłatne.
+  # Cron działa w UTC (w Polsce zimą +1 h, latem +2 h).
   schedule:
-    - cron: "17 5,11,17,23 * * *"
+    # Ceny paliw: co godzinę.
+    - cron: "17 * * * *"
+    # Dane rynkowe i publikacja „na wszelki wypadek” (naprawia nieudaną publikację): 4 razy dziennie.
+    - cron: "47 5,11,17,23 * * *"
   workflow_dispatch:
     inputs:
       backfill:
@@ -70,7 +74,7 @@ jobs:
           python -m fuelprices --backfill "$BACKFILL"
       - name: Pobierz dane rynkowe (ropa, kurs, ORLEN)
         # Dodatek – awaria zewnętrznych źródeł nie może blokować cen paliw.
-        if: github.event_name == 'schedule' || inputs.market
+        if: github.event.schedule == '47 5,11,17,23 * * *' || inputs.market
         continue-on-error: true
         run: python -m fuelprices.market
       - name: Zapisz zmiany w repozytorium
@@ -99,14 +103,15 @@ jobs:
 
   deploy:
     needs: update
-    # Publikuj po zmianie kodu strony, gdy pojawiły się nowe dane, a przy każdym przebiegu
-    # z harmonogramu także bez zmian – wtedy nieudana publikacja naprawia się sama
-    # najpóźniej po 6 godzinach (np. awaria GitHub Pages z 23.11.2026).
+    # Publikuj po zmianie kodu strony, gdy pojawiły się nowe dane, a w przebiegach „rynkowych”
+    # (4 razy dziennie) także bez zmian – wtedy nieudana publikacja naprawia się sama
+    # (np. awaria GitHub Pages z 23.11.2026).
     if: >-
       !cancelled() && (
         github.event_name == 'push' ||
         (needs.update.result == 'success' &&
-         (needs.update.outputs.changed == 'true' || github.event_name == 'schedule' ||
+         (needs.update.outputs.changed == 'true' ||
+          github.event.schedule == '47 5,11,17,23 * * *' ||
           inputs.publish))
       )
     runs-on: ubuntu-latest
