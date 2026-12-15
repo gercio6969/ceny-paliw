@@ -2,7 +2,7 @@
 // Service worker aplikacji Ceny paliw. Autor: Gerard Modlewski.
 
 // Zmieniaj wersję przy każdej zmianie plików aplikacji, żeby telefony pobrały nowe.
-const VERSION = "v6";
+const VERSION = "v7";
 const SHELL_CACHE = `shell-${VERSION}`;
 const DATA_CACHE = "data";
 const SHELL = [
@@ -14,6 +14,17 @@ const SHELL = [
   "icons/icon-192.png",
   "icons/icon-512.png",
   "icons/apple-touch-icon.png",
+  "art/road-day.svg",
+  "art/road-night.svg",
+  "art/facets.svg",
+  "fonts/barlow-latin-400-normal.woff2",
+  "fonts/barlow-latin-ext-400-normal.woff2",
+  "fonts/barlow-latin-600-normal.woff2",
+  "fonts/barlow-latin-ext-600-normal.woff2",
+  "fonts/barlow-condensed-latin-600-normal.woff2",
+  "fonts/barlow-condensed-latin-ext-600-normal.woff2",
+  "fonts/barlow-condensed-latin-700-normal.woff2",
+  "fonts/barlow-condensed-latin-ext-700-normal.woff2",
 ];
 
 self.addEventListener("install", (event) => {
