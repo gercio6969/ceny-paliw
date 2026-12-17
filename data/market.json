@@ -1,16 +1,12 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-16T23:36:17+00:00",
+  "updated_at": "2026-12-17T03:33:47+00:00",
   "items": {
     "brent": {
-      "value": 84.98,
-      "previous": 83.17,
-      "date": "2026-12-16",
+      "value": 86.31,
+      "previous": 86.18,
+      "date": "2026-12-17",
       "history": [
-        [
-          "2026-11-04",
-          94.62
-        ],
         [
           "2026-11-05",
           98.29
@@ -125,14 +121,18 @@
         ],
         [
           "2026-12-16",
-          84.98
+          86.18
+        ],
+        [
+          "2026-12-17",
+          86.31
         ]
       ],
       "unit": "USD/bbl",
       "label": "Ropa Brent",
       "source": "ICE Brent (kontrakt), Yahoo Finance",
       "stale": false,
-      "value_pln": 354.11
+      "value_pln": 359.65
     },
     "usdpln": {
       "value": 4.167,
