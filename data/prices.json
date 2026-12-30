@@ -1,29 +1,50 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-29T13:59:21+00:00",
+  "updated_at": "2026-12-30T13:12:03+00:00",
   "source": "Obwieszczenia Ministra Energii w sprawie maksymalnej ceny paliw ciekłych na stacji paliw (Monitor Polski, api.sejm.gov.pl) oraz komunikaty Ministerstwa Energii (gov.pl/web/energia)",
   "latest": {
-    "eli": "MP/2026/1265",
-    "position": 1265,
-    "announced": "2026-12-29",
-    "valid_from": "2026-12-30",
-    "source_url": "https://monitorpolski.gov.pl/MP/2026/1265",
+    "eli": "MP/2026/1268",
+    "position": 1268,
+    "announced": "2026-12-30",
+    "valid_from": "2026-12-31",
+    "source_url": "https://monitorpolski.gov.pl/M2026000126801.pdf",
     "prices": {
       "pb95": {
         "net": 5.48,
         "gross": 5.92
       },
       "pb98": {
-        "net": 6.07,
+        "net": 6.06,
         "gross": 6.55
       },
       "on": {
-        "net": 6.4,
-        "gross": 6.91
+        "net": 6.32,
+        "gross": 6.82
       }
     }
   },
   "history": [
+    {
+      "eli": "MP/2026/1268",
+      "position": 1268,
+      "announced": "2026-12-30",
+      "valid_from": "2026-12-31",
+      "source_url": "https://monitorpolski.gov.pl/M2026000126801.pdf",
+      "prices": {
+        "pb95": {
+          "net": 5.48,
+          "gross": 5.92
+        },
+        "pb98": {
+          "net": 6.06,
+          "gross": 6.55
+        },
+        "on": {
+          "net": 6.32,
+          "gross": 6.82
+        }
+      }
+    },
     {
       "eli": "MP/2026/1265",
       "position": 1265,
