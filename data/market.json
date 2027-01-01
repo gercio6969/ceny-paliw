@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-31T22:52:22+00:00",
+  "updated_at": "2027-01-01T04:03:48+00:00",
   "items": {
     "brent": {
       "value": 90.26,
@@ -271,19 +271,19 @@
       "source": "ORLEN, hurtowe ceny paliw",
       "products": {
         "pb95": {
-          "value": 5.214,
-          "per_m3": 5214.0,
-          "date": "2026-12-31"
+          "value": 5.613,
+          "per_m3": 5613.0,
+          "date": "2027-01-01"
         },
         "pb98": {
-          "value": 5.802,
-          "per_m3": 5802.0,
-          "date": "2026-12-31"
+          "value": 6.21,
+          "per_m3": 6210.0,
+          "date": "2027-01-01"
         },
         "on": {
-          "value": 6.038,
-          "per_m3": 6038.0,
-          "date": "2026-12-31"
+          "value": 6.292,
+          "per_m3": 6292.0,
+          "date": "2027-01-01"
         }
       },
       "stale": false
